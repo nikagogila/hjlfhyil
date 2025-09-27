@@ -1,0 +1,73 @@
+*{
+margin: 0;
+padding: 0;
+}
+body{
+    background-color: red;
+}
+.txt{
+  font-size: 200px;
+    color: black;
+    font-weight: bolder;
+   text-align: center;
+}
+.txt2{
+    width: 250px;
+
+}
+.box{
+background-color: blueviolet;
+width: 300px;
+margin-left: 400px;
+margin-top: 100px;
+}
+.box2{
+    background-color: blue;
+width: 300px;
+margin-left: 800px;
+margin-top: -230px;
+cursor: pointer;
+border-radius: 25px;
+border-color: aquamarine;
+aspect-ratio: 1/1;
+animation-name: hehe;
+animation-duration: 2s;
+animation-timing-function: ease-in-out;
+animation-iteration-count: infinite;
+animation-fill-mode: forwards;
+animation-play-state: running;
+position: static;
+}
+@keyframes hehe {
+    25%{
+        background-color: blanchedalmond;
+    }
+    50%{
+        background-color: coral;
+        border-radius: 75%;
+    }
+    75%{
+background-color: chartreuse;
+    }
+    100%{
+        background-color: midnightblue;
+        transform: translateX(100px)
+        rotate(360deg);
+    }
+}
+.txt3{
+    width: 250px;
+}
+.box:hover{
+    background-color: rgb(6, 167, 46);
+    cursor: pointer;
+    
+}
+.box2:hover{
+    background-color: goldenrod;
+    border-radius: 5px;
+    animation-play-state: paused;
+}
+button{
+
+}
